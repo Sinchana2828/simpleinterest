@@ -10,3 +10,7 @@ print("Simple Interest: ₹", round(SI, 2))
 A = P * (1 + R / 100) ** T
 CI = A - P
 print("Compound Interest: ₹", round(CI, 2))
+
+amount = principal * (1 + rate) ** time
+
+print(f"Amount after {time} years: {amount:.2f}")
